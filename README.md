@@ -14,14 +14,14 @@ An interactive photo gallery built with HTML, CSS, and JavaScript. Hover over an
 
 ## Live Demo
 
-- **Live View:** [Open in Browser](https://ShahriarTbc.github.io/JavaScript_Interactive_Photo_Gallery)
+- **Live View:** [Open in Browser](https://shariar-ahamed.github.io/JavaScript_Interactive_Photo_Gallery)
 
 ## Getting Started
 
 ### 1. Clone the Repository
 
 ```sh
-git clone https://github.com/ShahriarTbc/JavaScript_Interactive_Photo_Gallery.git
+git clone https://github.com/shariar-ahamed/JavaScript_Interactive_Photo_Gallery.git
 cd JavaScript_Interactive_Photo_Gallery
 ```
 
@@ -53,7 +53,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## Author
 
-[Shariar Ahamed](https://github.com/ShahriarTbc)
+[Shariar Ahamed](https://github.com/shariar-ahamed)
 
 ---
 
